@@ -1,0 +1,210 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch Models & Checkpoints
+models/checkpoints/*.pth
+models/checkpoints/*.pt
+models/checkpoints/*.ckpt
+models/checkpoints/*.bin
+models/checkpoints/pytorch_model.bin
+models/checkpoints/tf_model.h5
+*.safetensors
+
+# TensorBoard Logs
+logs/training/
+logs/api/
+logs/evaluation/
+logs/system/
+runs/
+tensorboard_logs/
+
+# Data Files (large datasets)
+data/raw/**/*.wav
+data/raw/**/*.mp3
+data/raw/**/*.flac
+data/processed/**/*.wav
+data/processed/**/*.mp3
+data/processed/**/*.npy
+data/processed/**/*.pt
+data/augmented/**/*.wav
+data/augmented/**/*.mp3
+
+# Keep structure but ignore content
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/augmented/.gitkeep
+!data/metadata/.gitkeep
+
+# Audio Output Files
+*.wav
+*.mp3
+*.flac
+output*.wav
+generated_*.wav
+sample_*.wav
+test_*.wav
+
+# Model Artifacts
+*.onnx
+*.tensorrt
+*.trt
+*.engine
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Weights & Biases
+wandb/
+
+# Cache
+.cache/
+*.cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+*.log
+*.out
+debug_info.txt
+system_info.txt
+
+# Compiled Extensions
+*.so
+*.dylib
+*.dll
+
+# PyTorch JIT
+torch_jit/
+
+# CUDA Cache
+.nv/
+
+# Package Files
+*.tar.gz
+*.zip
+*.rar
+
+# Documentation Build
+docs/_build/
+site/
+
+# Configuration (if contains sensitive info)
+# config/production.yaml
+# config/secrets.yaml
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# System Files
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Large Files (GitHub LFS should handle these)
+*.bin
+*.h5
+*.pkl
+*.pickle
+
+# Test Outputs
+test_outputs/
+eval_results/
+inference_samples/
+
+# Profiling
+*.prof
+*.profile
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Coverage
+.tox/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# Pytest
+.pytest_cache/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath
+*.sage.py
+
+# Rope
+.ropeproject
+
+# mkdocs
+/site
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/

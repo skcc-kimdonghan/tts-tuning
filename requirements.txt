@@ -1,0 +1,28 @@
+# ⚠️ PyTorch 설치 전에 먼저 ./install_pytorch.sh를 실행하세요!
+# 또는 수동으로 설치: 
+# Linux + CUDA: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+# macOS/CPU: pip install torch torchvision torchaudio
+
+# 오디오 처리 (필수)
+librosa>=0.10.0
+soundfile>=0.12.0
+resampy>=0.4.0
+
+# STT (데이터 전처리용)
+openai-whisper>=20231117
+
+# 기본 유틸리티
+numpy>=1.24.0,<2.0.0  # NumPy 2.x 호환성 문제 회피
+pyyaml>=6.0.0
+tqdm>=4.66.0
+matplotlib>=3.7.0
+
+# 학습 모니터링
+tensorboard>=2.15.0
+
+# 오디오 품질 평가
+pesq>=0.0.4
+
+# 개발 편의성
+loguru>=0.7.0
+rich>=13.6.0
